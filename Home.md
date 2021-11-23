@@ -8,7 +8,7 @@ Please get token from https://github.com/settings/tokens
 like: ghp_nsKdE8cdprint5whEllXw7oCe4rfzl4M1dQo   
 [more](https://github.com/Limourli-liu/daily_fudan/wiki#q1how-to-fix-out-of-remote-rejected-master---master-refusing-to-allow-a-github-app-to-create-or-update-workflow-githubworkflowsmainyml-without-workflows-permission-)
 ### KEY_IV
--ck "yourKEY" -civ "yourIV"
+-ck "yourKEY" -civ "yourIV"  
 如果想关闭print函数，加上 -nup 参数即可
 ### SCHEDULE
 20 23 5 9 4 20  
