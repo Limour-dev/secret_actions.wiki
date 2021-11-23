@@ -1,0 +1,1 @@
+repo: https://github.com/Limour-dev/daily_fudan_core
