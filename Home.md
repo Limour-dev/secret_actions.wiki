@@ -1,8 +1,8 @@
 Welcome to the secret_actions wiki!
-## Example
+# Example
 1. [Example 1 daily_fudan_core](https://github.com/Limour-dev/secret_actions/wiki/Example-1-daily_fudan_core)
 2. [Example 2 AutoMihoyoBBS](https://github.com/Limour-dev/secret_actions/wiki/Example-2-AutoMihoyoBBS)
-## Actions secrets
+# Actions secrets
 ### GH_PAT
 Please get token from https://github.com/settings/tokens  
 like: ghp_nsKdE8cdprint5whEllXw7oCe4rfzl4M1dQo   
